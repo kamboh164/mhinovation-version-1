@@ -76,7 +76,7 @@
   async function startStudio() {
     try {
       await Promise.all([load('https://cdnjs.cloudflare.com/ajax/libs/three.js/0.159.0/three.min.js'), load(root + 'models/studio-models.js'), load(root + 'studio.js')]);
-      await Promise.race([document.fonts?.load('700 40px Oswald'), new Promise(r => setTimeout(r, 1500))]).catch(() => {});
+      await Promise.race([document.fonts?.load('700 40px Poppins'), new Promise(r => setTimeout(r, 1500))]).catch(() => {});
       studio = window.MHStudio($('#boxCanvas'), state); status.textContent = '';
     } catch (error) {
       console.warn('3D preview unavailable:', error);

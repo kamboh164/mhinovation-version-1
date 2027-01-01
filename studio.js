@@ -47,8 +47,8 @@ window.MHStudio = (canvas, initial) => {
     }
     if (label && text) {
       use(0); let size = wide ? h * .46 : tall ? w * .3 : h * .2; const words = tall ? text.split(/\s+/) : [text]; const room = w * (wide ? .6 : .84);
-      x.font = `700 ${size}px Oswald, "Arial Narrow", sans-serif`; const widest = Math.max(...words.map(t => x.measureText(t).width)); if (widest > room) size *= room / widest;
-      x.font = `700 ${size}px Oswald, "Arial Narrow", sans-serif`; x.textBaseline = 'alphabetic';
+      x.font = `700 ${size}px Poppins, system-ui, sans-serif`; const widest = Math.max(...words.map(t => x.measureText(t).width)); if (widest > room) size *= room / widest;
+      x.font = `700 ${size}px Poppins, system-ui, sans-serif`; x.textBaseline = 'alphabetic';
       words.forEach((t, i) => x.fillText(t, w * .07, (wide ? h / 2 + size * .36 : w * .07 + size * .9) + i * size * 1.08));
     }
     const t = new T.CanvasTexture(c); t.anisotropy = 8; if (!mask) t.colorSpace = T.SRGBColorSpace; return t;
